@@ -17,7 +17,7 @@ Core logic lives in the importable package `code/mfrag/preprocessing/`.
 
 ```bash
 export MFRAG_ROOT=/path/to/mFrag
-export PYTHONPATH=$MFRAG_ROOT/code:$PYTHONPATH
+export PYTHONPATH=$MFRAG_ROOT/software:$PYTHONPATH
 
 REF=/path/to/hg19.fa
 BAM=/path/to/sample.bam

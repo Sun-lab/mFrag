@@ -1,0 +1,3 @@
+model,feature,coupling_scheme,alpha_shrink,lambda_mds,n_pcs,lasso_C,cv_roc_auc,weights_file
+mFrag-Weight (Frag length / S/L ratio),S/L ratio,HealthyRef shrink,0.75,,66,0.31622776601683794,0.8321634615384615,mfrag_weight_frag_length_coupling_weights.csv
+mFrag-Weight (Motif / MDS),MDS (motif diversity score),HealthyRef filled lambda,,0.5,54,215.44346900318823,0.7275707196029777,mfrag_weight_motif_mds_coupling_weights.csv

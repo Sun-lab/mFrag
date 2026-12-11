@@ -1,21 +1,34 @@
-# Figure reproduction scripts
+# analysis/
 
-Each subdirectory contains symlinks to the plotting scripts used in the manuscript.
+Manuscript figure and ablation scripts (reproduction / exploratory plotting).
 
 | Directory | Manuscript |
 |-----------|------------|
-| `figure2/` | Figure 2 — external methylation vs S/L (Mathios/Fragment_length) |
-| `figure3/` | Figure 3 — external methylation vs MDS / motifs (Mathios/End4Motif) |
-| `figure4/` | Figure 4 — mFrag vs DELFI bootstrap |
-| `figure5/` | Figure 5 — stage I/II interpretability |
-| `figure6/` | Figure 6 — detection depth, IG, Fragle comparison |
-| `supplementary_figure1/` | Sup. Fig. 1 |
-| `supplementary_figure2/` | Sup. Fig. 2 — cohort-wide IG heatmaps |
-| `supplementary_figure3/` | Sup. Fig. 3 — mFrag-Net ablation |
-| `supplementary_figure4/` | Sup. Fig. 4 — permuted coupling null |
-| `supplementary_figure5/` | Sup. Fig. 5 — architecture / classifier ablation |
-| `supplementary_figure6/` | Sup. Fig. 6 — Fragle, depth, FinaleMe |
+| `figure2/` | Figure 2 — external methylation vs S/L |
+| `figure3/` | Figure 3 — external methylation vs MDS / motifs |
+| `figure4/` | Figure 4 — mFrag (Frag length) vs DELFI-style |
+| `figure5/` | Figure 5 — stage-specific diagnostics / IG |
+| `figure6/` | Figure 6 — benchmarks, depth, sens@spec |
+| `supplementary_figure2/` … `supplementary_figure6/` | Legacy folder names from earlier drafts |
+| `mfrag_combine_weight_net/` | Weight–Net fusion / stacking controls |
 
-Run from repository root with `MFRAG_ROOT` set and `PYTHONPATH=code:../Mathios/scripts`.
+**Current Additional file figure map (GM manuscript):**
 
-Compiled PNGs: `../mFrag_Figures/Fianl_Figures/`. Scripts symlink to `../mFrag_Figures/`.
+| AF figure | Content |
+|-----------|---------|
+| Fig. S1 | Window-size sensitivity |
+| Fig. S2 | Motif-model performance (parallel to Fig. 4) |
+| Fig. S3 | Cohort-wide IG maps |
+| Fig. S4 | Multimodal fusion / concatenation |
+| Fig. S5 | Weight permutation + methylation-channel ablation |
+| Fig. S6 | PCA ablation + CNN→MLP |
+| Fig. S7 | Classifier / unweighted / stacking |
+
+Run from repository root with:
+
+```bash
+export MFRAG_ROOT=/path/to/mFrag
+export PYTHONPATH=$MFRAG_ROOT/software:$PYTHONPATH
+```
+
+Assembled PNGs for the paper live outside this repo (e.g. `mFrag_Figures/`); scripts here regenerate panel components.

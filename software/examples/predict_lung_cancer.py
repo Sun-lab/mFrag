@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 os.environ.setdefault("MFRAG_ROOT", str(ROOT))
-sys.path.insert(0, str(ROOT / "code"))
+sys.path.insert(0, str(ROOT / "software"))
 
 from mfrag import (
     MFragNetEnd4Motif,
@@ -45,8 +45,8 @@ def main() -> int:
     )
     p_net_frag = float(frag_net.predict_proba(SAMPLE))
     p_net_motif = float(motif_net.predict_proba(SAMPLE))
-    print(f"mFrag-Net (fragment length): {p_net_frag:.4f}")
-    print(f"mFrag-Net (end 4-mer motif): {p_net_motif:.4f}")
+    print(f"mFrag-Net (Frag length): {p_net_frag:.4f}")
+    print(f"mFrag-Net (Motif):       {p_net_motif:.4f}")
 
     # mFrag-Weight: point to row-zscored wide CSVs produced by build_mfrag_weight_inputs
     sl_wide = ROOT / "work" / "mfrag_weight" / "slratio_row_zscore.csv"

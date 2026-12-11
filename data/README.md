@@ -39,8 +39,8 @@ data/
 
 ```bash
 export MFRAG_ROOT=/path/to/mFrag
-export PYTHONPATH=$MFRAG_ROOT/code:$PYTHONPATH
-python code/scripts/export_study_results.py
+export PYTHONPATH=$MFRAG_ROOT/software:$PYTHONPATH
+python software/scripts/export_study_results.py
 ```
 
 Requires a local checkout of the LUCAS feature pipeline (`Mathios/Final_data_24`) for matrix export, or use the committed files directly.
@@ -48,7 +48,7 @@ Requires a local checkout of the LUCAS feature pipeline (`Mathios/Final_data_24`
 ## Supplementary File 1
 
 ```bash
-python code/scripts/build_supplementary_file_1.py
+python software/scripts/build_supplementary_file_1.py
 ```
 
 | Column | Description |
@@ -63,4 +63,15 @@ Pooled single-CpG tables used during preprocessing (~650–775 MB each) are deri
 - Loyfer *et al.*, *Nature* 613, 355–364 (2023); GEO **GSE186458**
 - Zhang *et al.*, *Cell Rep.* 44, 116197 (2025); GEO **GSE212391**
 
-Download processed CpG tables from GEO or rebuild with `code/preprocessing/annotate_fragments.py`.
+Download processed CpG tables from GEO or rebuild with `software/preprocessing/annotate_fragments.py`.
+
+## mFrag-Weight HealthyRef weights
+
+Primary manuscript coupling weights and hyperparameters:
+
+- `mfrag_weight/healthyref/parameters.csv`
+- `mfrag_weight/healthyref/coupling_weights.csv`
+- `mfrag_weight/healthyref/mfrag_weight_frag_length_coupling_weights.csv`
+- `mfrag_weight/healthyref/mfrag_weight_motif_mds_coupling_weights.csv`
+
+See `mfrag_weight/healthyref/README.md`.

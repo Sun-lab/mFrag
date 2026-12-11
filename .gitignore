@@ -18,8 +18,8 @@ build/
 venv/
 
 # Models (optional: track small joblib/pt via Git LFS instead)
-# code/mfrag_weight/**/models/*
-# code/mfrag_net/**/models/*
+# software/mfrag_weight/**/models/*
+# software/mfrag_net/**/models/*
 
 # IDE / OS
 .idea/

@@ -6,7 +6,7 @@ from pathlib import Path
 
 MFRAG_ROOT = Path(os.environ.get("MFRAG_ROOT", Path(__file__).resolve().parents[2]))
 DATA_DIR = MFRAG_ROOT / "data"
-CODE_DIR = MFRAG_ROOT / "code"
+SOFTWARE_DIR = MFRAG_ROOT / "software"
 
 EXT_METH_LUNG = DATA_DIR / "external_methylation" / "external_window_mean_beta_lung.csv"
 SUPPLEMENTARY_FILE_1 = DATA_DIR / "supplementary_file_1_coupling_weights.csv"
@@ -21,10 +21,10 @@ LUNG_TRAIN_LREF = DATA_DIR / "lung_cancer" / "training" / "lung_ref_methylation_
 LUNG_TEST_HREF = DATA_DIR / "lung_cancer" / "testing" / "healthy_ref_methylation_zscored"
 LUNG_TEST_LREF = DATA_DIR / "lung_cancer" / "testing" / "lung_ref_methylation_zscored"
 
-MFRAG_WEIGHT_SL_LUNG = CODE_DIR / "mfrag_weight" / "mfrag_weight_sl_ratio" / "lung_cancer" / "models"
-MFRAG_WEIGHT_MDS_LUNG = CODE_DIR / "mfrag_weight" / "mfrag_weight_mds" / "lung_cancer" / "models"
-MFRAG_NET_FRAG_LUNG = CODE_DIR / "mfrag_net" / "mfrag_net_frag_length" / "lung_cancer" / "models"
-MFRAG_NET_MOTIF_LUNG = CODE_DIR / "mfrag_net" / "mfrag_net_end4motif" / "lung_cancer" / "models"
+MFRAG_WEIGHT_SL_LUNG = SOFTWARE_DIR / "mfrag_weight" / "mfrag_weight_sl_ratio" / "lung_cancer" / "models"
+MFRAG_WEIGHT_MDS_LUNG = SOFTWARE_DIR / "mfrag_weight" / "mfrag_weight_mds" / "lung_cancer" / "models"
+MFRAG_NET_FRAG_LUNG = SOFTWARE_DIR / "mfrag_net" / "mfrag_net_frag_length" / "lung_cancer" / "models"
+MFRAG_NET_MOTIF_LUNG = SOFTWARE_DIR / "mfrag_net" / "mfrag_net_end4motif" / "lung_cancer" / "models"
 
 # Bundled reference data defaults
 POOLED_HEALTHY_CPG = DATA_DIR / "external_methylation" / "pooled_23samples_cfDNA_single_cpg_sites.csv"
