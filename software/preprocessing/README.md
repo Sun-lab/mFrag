@@ -1,7 +1,7 @@
 # Preprocessing scripts
 
 Runnable command-line scripts for the mFrag preprocessing pipeline.  
-Core logic lives in the importable package `code/mfrag/preprocessing/`.
+Core logic lives in the importable package `software/mfrag/preprocessing/`.
 
 ## Scripts
 
@@ -25,7 +25,7 @@ STEM=MY_SAMPLE_lung_cancer
 WORK=$MFRAG_ROOT/work/$STEM
 
 # Step 1: BAM → annotated fragment CSV
-python code/preprocessing/prepare_fragment_csv.py \
+python software/preprocessing/prepare_fragment_csv.py \
   --bam "$BAM" \
   --ref-fasta "$REF" \
   --out-csv "$WORK/${STEM}.csv" \
@@ -33,12 +33,12 @@ python code/preprocessing/prepare_fragment_csv.py \
   --gc-weights-csv "$MFRAG_ROOT/data/gc_weights/weights_testing.csv"
 
 # Step 2: mFrag-Net inputs
-python code/preprocessing/build_mfrag_net_inputs.py \
+python software/preprocessing/build_mfrag_net_inputs.py \
   --fragments-csv "$WORK/${STEM}.csv" \
   --out-dir "$WORK/mfrag_net"
 
 # Step 3: mFrag-Weight inputs
-python code/preprocessing/build_mfrag_weight_inputs.py \
+python software/preprocessing/build_mfrag_weight_inputs.py \
   --fragments-csv "$WORK/${STEM}.csv" \
   --length-raw-dir "$WORK/mfrag_net/fragment_length_raw_weights" \
   --out-dir "$WORK/mfrag_weight"
