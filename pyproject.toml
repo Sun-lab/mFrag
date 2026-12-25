@@ -4,9 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mfrag"
-version = "0.1.0"
-description = "Methylation-informed cfDNA fragmentomics for lung cancer early detection"
+version = "1.0.0"
+description = "External methylation-informed deep learning for early lung cancer detection by low-depth cfDNA fragmentomics without patient methylation assays"
 readme = "README.md"
+license = {text = "MIT"}
 requires-python = ">=3.9"
 dependencies = [
   "numpy>=1.23",

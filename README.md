@@ -1,6 +1,6 @@
 # mFrag
 
-**Integrating external DNA methylation references into cfDNA fragmentomics for early lung cancer detection**
+**mFrag: External Methylation-Informed Deep Learning Improves Early Lung Cancer Detection by Low-Depth cfDNA Fragmentomics Without Patient Methylation Assays**
 
 Reusable software + pretrained lung-cancer models accompanying Cui *et al.*  
 Primary training: LUCAS shallow WGS. Primary testing: independent case–control set (385 non-cancer + 46 lung cancers).
@@ -156,11 +156,11 @@ Raw LUCAS / testing BAMs: as described in the manuscript (EGA / published cohort
 
 ## Citation
 
-Cui S, et al. *mFrag: external methylation-informed deep learning improves early lung cancer detection by low-depth cfDNA fragmentomics.* (manuscript).
+Cui S, et al. *mFrag: External Methylation-Informed Deep Learning Improves Early Lung Cancer Detection by Low-Depth cfDNA Fragmentomics Without Patient Methylation Assays.* (manuscript).
 
 ```
 @software{mfrag,
-  title = {mFrag},
+  title = {mFrag: External Methylation-Informed Deep Learning Improves Early Lung Cancer Detection by Low-Depth cfDNA Fragmentomics Without Patient Methylation Assays},
   author = {Cui, Saishi and Sun, Wei and others},
   url = {https://github.com/Sun-lab/mFrag},
   year = {2026}
@@ -169,4 +169,4 @@ Cui S, et al. *mFrag: external methylation-informed deep learning improves early
 
 ## License
 
-See repository license terms. Pretrained models are for research use consistent with source-cohort data-use agreements.
+This repository is released under the [MIT License](LICENSE). Pretrained models are for research use consistent with source-cohort data-use agreements.
